@@ -1,0 +1,3 @@
+Muito simples, antes de tudo, abra o arquivo config, coloque seu email e senha da blaze, depois o valor da ficha, e quantos greens e reds você quer que o robô pare de operar, salve o arquivo e clique no arquivo robô para ele começar a jogar sozinho.
+
+IMPORTANTE: Quando o robô abrir o navegador, o navegador vai perguntar se quer salvar o login, clique na opção "nunca" pois se não isso pode bugar nas próximas vezes que abrir, tem que deixar o robô sempre preencher sozinho o login.
